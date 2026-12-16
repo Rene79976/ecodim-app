@@ -16,6 +16,7 @@ import AbsencesDirecteur from './pages/directeur/AbsencesDirecteur'
 import DashboardMoniteur from './pages/moniteur/DashboardMoniteur'
 import Enfants from './pages/moniteur/Enfants'
 import AjoutEnfant from './pages/moniteur/AjoutEnfant'
+import ModifierEnfant from './pages/moniteur/ModifierEnfant'
 import RapportDimanche from './pages/moniteur/RapportDimanche'
 import AbsencesMoniteur from './pages/moniteur/AbsencesMoniteur'
 import Proprietaire from './pages/Proprietaire'
@@ -209,6 +210,7 @@ export default function App() {
 
       <Route path="/enfants" element={<ProtectedRoute role="moniteur"><Enfants /></ProtectedRoute>} />
       <Route path="/enfants/ajouter" element={<ProtectedRoute role="moniteur"><AjoutEnfant /></ProtectedRoute>} />
+      <Route path="/enfants/:id" element={<ProtectedRoute role="moniteur"><ModifierEnfant /></ProtectedRoute>} />
       <Route path="/rapport" element={<ProtectedRoute role="moniteur"><RapportDimanche /></ProtectedRoute>} />
 
       <Route path="*" element={<Navigate to="/" replace />} />
